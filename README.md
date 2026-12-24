@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [kundajelab/deeplift](https://github.com/kundajelab/deeplift). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 DeepLIFT: Deep Learning Important FeaTures
 ===
 [![Build Status](https://api.travis-ci.org/kundajelab/deeplift.svg?branch=master)](https://travis-ci.org/kundajelab/deeplift)
